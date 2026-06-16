@@ -1,0 +1,12 @@
+This repository includes the following required files for public GitHub use:
+
+- README.md: project description, build instructions, and usage notes
+- pom.xml: Maven build configuration
+- src/main/java/: source code
+- src/main/resources/Iris.csv: dataset for the Iris demo
+README.md: project description, build instructions, and usage notes
+pom.xml: Maven build configuration
+src/main/java/: source code
+src/main/resources/Iris.csv: dataset for the Iris demo
+
+- .gitignore: excludes Maven and IDE artifacts
