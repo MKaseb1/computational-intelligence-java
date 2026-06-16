@@ -6,9 +6,9 @@ Built with core Java and Maven, this repository is designed for learning, experi
 
 ---
 
-## 🚀 Features
+## Features
 
-### 🧬 Genetic Algorithms
+### Genetic Algorithms
 
 - Flexible chromosome support: binary, integer, and floating-point encodings
 - Selection operators: Roulette Wheel, Tournament, Rank
@@ -16,14 +16,14 @@ Built with core Java and Maven, this repository is designed for learning, experi
 - Mutation operators: Bit-flip, Swap, Gaussian, Non-uniform
 - Custom fitness and stopping strategies for optimization problems
 
-### 📐 Fuzzy Logic
+### Fuzzy Logic
 
 - Membership functions: Triangular, Trapezoidal, Gaussian
 - Mamdani and Sugeno inference engines
 - Standard fuzzy operators: Min/Max, Product, Sum
 - Defuzzification: Centroid and Mean of Maximum
 
-### 🧠 Neural Networks
+### Neural Networks
 
 - Fully connected feedforward MLP architecture
 - Activation functions: Sigmoid, Tanh, ReLU, Linear
@@ -32,7 +32,7 @@ Built with core Java and Maven, this repository is designed for learning, experi
 
 ---
 
-## 📁 Repository structure
+## Repository structure
 
 - `src/main/java/` — Java source code
 - `src/main/resources/` — application resources (including `Iris.csv`)
@@ -40,14 +40,24 @@ Built with core Java and Maven, this repository is designed for learning, experi
 
 ---
 
-## 🛠️ Requirements
+## 🧩 Examples
+
+This repository includes runnable examples for each major component:
+
+- Genetic Algorithms: `genetic.Main` and `genetic.NQueen.NQueenSolverCLI` (N-Queens demo)
+- Fuzzy Logic: `fuzzylogic.Demo` and `fuzzylogic.FootballTestValidator` (Football fuzzy system)
+- Neural Networks (ANN): `neuralnetwork.Iris.IrisDemo` (Iris classification demo)
+
+---
+
+## Requirements
 
 - Java 21 JDK
 - Maven 3.8+ or later
 
 ---
 
-## 🔧 Build and run
+## Build and run
 
 1. Build the project:
 
@@ -64,20 +74,7 @@ java -cp target/classes MainMenu
 3. Run a specific phase directly:
 
 ```bash
-java -cp target/classes Phase1.Main
-java -cp target/classes Phase2.Demo
-java -cp target/classes Phase3.Iris.IrisDemo
+java -cp target/classes genetic.Main
+java -cp target/classes fuzzylogic.Demo
+java -cp target/classes neuralnetwork.Iris.IrisDemo
 ```
-
----
-
-## 📌 Notes
-
-- The Iris classification demo reads `src/main/resources/Iris.csv`.
-- The repository is intentionally dependency-free and does not require external libraries.
-
----
-
-## 🤝 Contributing
-
-Contributions are welcome! Feel free to open issues, submit bug fixes, or suggest improvements.

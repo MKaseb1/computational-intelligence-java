@@ -1,6 +1,6 @@
-import Phase1.NQueen.NQueenSolverCLI;
-import Phase2.Demo;
-import Phase3.Iris.IrisDemo;
+import fuzzylogic.Demo;
+import genetic.NQueen.NQueenSolverCLI;
+import neuralnetwork.Iris.IrisDemo;
 
 import java.util.Scanner;
 
